@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Veritás kártya memória játék - teszteld a memóriádat!">
+    <title>Veritás Kártya Játék</title>
+    <link rel="stylesheet" href="verity_card_game.css">
+</head>
+<body onload="startGame()">
+    <div class="container">
+        <header class="header">
+            <h1>Veritás Kártya Játék</h1>
+            
+            <div class="stats" role="region" aria-label="Játék statisztikák">
+                <div class="stat">
+                    <div class="stat-label" id="label-lepesek">Lépések</div>
+                    <div class="stat-value" id="lepesek" aria-labelledby="label-lepesek" aria-live="polite">0</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-label" id="label-ido">Idő</div>
+                    <div class="stat-value" id="ido" aria-labelledby="label-ido" aria-live="off">0:00</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-label" id="label-parok">Párok</div>
+                    <div class="stat-value" id="parok" aria-labelledby="label-parok" aria-live="polite">0/8</div>
+                </div>
+            </div>
+        </header>
+
+        <main class="game-board" id="JatekTerulet" aria-label="Játéktér"></main>
+
+        <div class="controls">
+            <button class="btn" type="button" onclick="newGame()">Új játék</button>
+        </div>
+    </div>
+    <div class="modal" id="winModal" role="dialog" aria-modal="true" aria-labelledby="winModalTitle" aria-hidden="true">
+        <div class="modal-content">
+            <h2 id="winModalTitle">Nyertél!</h2>
+            <p>Lépések: <span id="finalMoves">0</span><br>Időd: <span id="finalTime">0:00</span></p>
+            <button class="btn" type="button" onclick="newGame()">Játssz Újra!</button>
+        </div>
+    </div>
+
+    <script src="verity_card_Game.js"></script>
+</body>
+</html>
