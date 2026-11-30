@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="hu-HU">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visszaszámláló</title>
+    <link rel="stylesheet" href="visszaszamlalo.css" />
+    <script src="visszaszamlalo.js"></script>
+  </head>
+  <body>
+    <img src="logo.png" alt="Logo" class="logokep" />
+    <h1>Visszaszámláló</h1>
+    <section>
+      <h2>Ennyi idő van idáig:</h2>
+      <h2 id="cel-nev">ismeretlen dátum</h2>
+      <h3 class="idozito" id="idozito-kijelzo">
+        hónap, hét, nap, óra, perc, másodperc
+      </h3>
+      <br />
+      <p class="felsolec">
+        Ez a Visszaszámláló megmondja önnek mennyi idő van hátra az ön által
+        megadott dátumig, állíthat saját dátumot, vagy választhat a mi általunk
+        beállított dátumjaink közül is
+      </p>
+    </section>
+    <br />
+
+    <section class="datumvalaszto">
+      <input
+        type="number"
+        id="input-honap"
+        placeholder="Hónap"
+        min="1"
+        max="12"
+      />
+      <input type="number" id="input-nap" placeholder="Nap" min="1" max="31" />
+      <input type="button" id="gomb-inditas" value="Számoljunk Vissza" />
+    </section>
+    <h1 class="h1_2">Ünnepek</h1>
+    <table>
+      <tbody>
+        <tr>
+          <td>
+            <section class="unnep" data-honap="12" data-nap="24" data-nev="Karácsony">
+              <h3>Karácsony</h3>
+              <a href="https://hu.wikipedia.org/wiki/Kar%C3%A1csony" target="_blank">Karácsony</a>
+            </section>
+          </td>
+          <td>
+            <section class="unnep" data-honap="4" data-nap="20" data-nev="Húsvét (következő)">
+              <h3>Húsvét</h3>
+              <a href="https://hu.wikipedia.org/wiki/H%C3%BAsv%C3%A9t" target="_blank">Húsvét</a>
+            </section>
+          </td>
+          <td>
+            <section class="unnep" data-honap="10" data-nap="31" data-nev="Halloween">
+              <h3>Halloween</h3>
+              <a href="https://hu.wikipedia.org/wiki/Halloween" target="_blank">Halloween</a>
+            </section>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <section class="unnep" data-honap="3" data-nap="15" data-nev="Március 15.">
+              <h3>Március 15.</h3>
+              <a href="https://hu.wikipedia.org/wiki/M%C3%A1rcius_15." target="_blank">Március 15.</a>
+            </section>
+          </td>
+          <td>
+            <section class="unnep" data-honap="8" data-nap="20" data-nev="Augusztus 20.">
+              <h3>Augusztus 20.</h3>
+              <a href="https://hu.wikipedia.org/wiki/Augusztus_20-i_nemzeti_%C3%BCnnep" target="_blank">Augusztus 20-i nemzeti ünnep</a>
+            </section>
+          </td>
+          <td>
+            <section class="unnep" data-honap="5" data-nap="1" data-nev="Május 1.">
+              <h3>Május 1.</h3>
+              <a href="https://hu.wikipedia.org/wiki/A_munka_%C3%BCnnepe" target="_blank">A munka ünnepe</a>
+            </section>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <section class="unnep" data-honap="10" data-nap="23" data-nev="Október 23.">
+              <h3>Október 23</h3>
+              <a href="https://hu.wikipedia.org/wiki/1956-os_forradalom" target="_blank">1956-os forradalom</a>
+            </section>
+          </td>
+          <td>
+            <section class="unnep" data-honap="1" data-nap="1" data-nev="Újév">
+              <h3>Újév</h3>
+              <a href="https://hu.wikipedia.org/wiki/%C3%9Aj%C3%A9v" target="_blank">Újév</a>
+            </section>
+          </td>
+          <td>
+            <section class="unnep" data-honap="11" data-nap="1" data-nev="Mindenszentek">
+              <h3>Mindenszentek</h3>
+              <a href="https://hu.wikipedia.org/wiki/Mindenszentek" target="_blank">Mindenszentek</a>
+            </section>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="3" style="text-align: center;">
+              <section class="unnep" data-honap="2" data-nap="29" data-nev="Szökőnap">
+                  <h3>Szökőnap</h3>
+                  <a href="https://hu.wikipedia.org/wiki/Sz%C3%B6k%C5%91nap" target="_blank">Szökőnap</a>
+              </section>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
