@@ -1,0 +1,415 @@
+body,
+h1,
+.h1_2,
+h2,
+h3,
+p,
+section,
+.unnep,
+.datumvalaszto,
+input {
+  transition:
+    background-color 0.5s ease,
+    color 0.5s ease,
+    border-color 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+body {
+  position: relative;
+  background-color: rgb(35, 35, 35);
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+}
+
+.logokep {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 200px;
+  height: auto;
+}
+
+h1 {
+  color: crimson;
+  text-align: center;
+  font-size: 35pt;
+}
+
+.h1_2 {
+  color: white;
+  text-align: center;
+  font-size: 35pt;
+}
+
+h2 {
+  color: whitesmoke;
+  text-align: center;
+  font-size: 25pt;
+}
+
+.idozito {
+  color: crimson;
+  text-align: center;
+  font-size: 20pt;
+}
+
+h3 {
+  color: whitesmoke;
+  text-align: center;
+  font-size: 20pt;
+}
+
+p {
+  color: rgb(150, 150, 150);
+  font-size: 12pt;
+}
+
+.felsolec {
+  color: rgb(150, 150, 150);
+  font-size: 15pt;
+}
+
+input {
+  margin: 10px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+section {
+  background-color: rgb(80, 80, 80);
+  padding: 20px;
+  margin: 25px auto;
+  max-width: 800px;
+  border-radius: 15px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.4);
+}
+
+.datumvalaszto {
+  background-color: rgb(80, 80, 80);
+  padding: 20px;
+  margin: 25px auto;
+  max-width: 800px;
+  border-radius: 15px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+table {
+  margin: 15px auto;
+  max-width: 800px;
+}
+
+.unnep {
+  background-color: rgb(80, 80, 80);
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 800px;
+  border-radius: 15px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.1s ease;
+}
+
+.unnep:hover {
+  background-color: rgb(110, 110, 110);
+}
+
+.unnep:active {
+  background-color: rgb(70, 70, 70);
+  transform: scale(0.99);
+}
+
+.unnep a {
+  color: crimson;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 5px;
+  transition: color 0.2s ease;
+}
+
+.unnep a:hover {
+  color: #ff5252;
+  text-decoration: underline;
+}
+
+body[data-theme="Karácsony"] {
+  background-color: #0d3b1e;
+}
+body[data-theme="Karácsony"] section,
+body[data-theme="Karácsony"] .datumvalaszto,
+body[data-theme="Karácsony"] .unnep {
+  background-color: #1a5e32;
+}
+body[data-theme="Karácsony"] h1,
+body[data-theme="Karácsony"] .idozito,
+body[data-theme="Karácsony"] .unnep a {
+  color: #ff3333;
+}
+body[data-theme="Karácsony"] h2,
+body[data-theme="Karácsony"] h3,
+body[data-theme="Karácsony"] .h1_2 {
+  color: #ffd700;
+}
+body[data-theme="Karácsony"] p,
+body[data-theme="Karácsony"] .felsolec {
+  color: #e0f2e9;
+}
+
+body[data-theme="Halloween"] {
+  background-color: #12021c;
+}
+body[data-theme="Halloween"] section,
+body[data-theme="Halloween"] .datumvalaszto,
+body[data-theme="Halloween"] .unnep {
+  background-color: #2a0845;
+}
+body[data-theme="Halloween"] h1,
+body[data-theme="Halloween"] .idozito,
+body[data-theme="Halloween"] .unnep a {
+  color: #ff6600;
+}
+body[data-theme="Halloween"] h2,
+body[data-theme="Halloween"] h3,
+body[data-theme="Halloween"] .h1_2 {
+  color: #cc66ff;
+}
+body[data-theme="Halloween"] p,
+body[data-theme="Halloween"] .felsolec {
+  color: #d1b3ff;
+}
+
+body[data-theme="Újév"] {
+  background-color: #0b132b;
+}
+body[data-theme="Újév"] section,
+body[data-theme="Újév"] .datumvalaszto,
+body[data-theme="Újév"] .unnep {
+  background-color: #1c2541;
+}
+body[data-theme="Újév"] h1,
+body[data-theme="Újév"] .idozito,
+body[data-theme="Újév"] .unnep a {
+  color: #f4d03f;
+}
+body[data-theme="Újév"] h2,
+body[data-theme="Újév"] h3,
+body[data-theme="Újév"] .h1_2 {
+  color: #ffffff;
+}
+body[data-theme="Újév"] p,
+body[data-theme="Újév"] .felsolec {
+  color: #5bc0be;
+}
+
+body[data-theme="Március 15."],
+body[data-theme="Augusztus 20."],
+body[data-theme="Október 23."] {
+  background-color: #210d10;
+}
+body[data-theme="Március 15."] section,
+body[data-theme="Augusztus 20."] section,
+body[data-theme="Október 23."] section,
+body[data-theme="Március 15."] .datumvalaszto,
+body[data-theme="Augusztus 20."] .datumvalaszto,
+body[data-theme="Október 23."] .datumvalaszto,
+body[data-theme="Március 15."] .unnep,
+body[data-theme="Augusztus 20."] .unnep,
+body[data-theme="Október 23."] .unnep {
+  background-color: #4a151b;
+}
+body[data-theme="Március 15."] h1,
+body[data-theme="Augusztus 20."] h1,
+body[data-theme="Október 23."] h1,
+body[data-theme="Március 15."] .idozito,
+body[data-theme="Augusztus 20."] .idozito,
+body[data-theme="Október 23."] .idozito,
+body[data-theme="Március 15."] .unnep a,
+body[data-theme="Augusztus 20."] .unnep a,
+body[data-theme="Október 23."] .unnep a {
+  color: #ce2939;
+}
+body[data-theme="Március 15."] h2,
+body[data-theme="Augusztus 20."] h2,
+body[data-theme="Október 23."] h2,
+body[data-theme="Március 15."] h3,
+body[data-theme="Augusztus 20."] h3,
+body[data-theme="Október 23."] h3,
+body[data-theme="Március 15."] .h1_2,
+body[data-theme="Augusztus 20."] .h1_2,
+body[data-theme="Október 23."] .h1_2 {
+  color: #ffffff;
+}
+body[data-theme="Március 15."] p,
+body[data-theme="Augusztus 20."] p,
+body[data-theme="Október 23."] p,
+body[data-theme="Március 15."] .felsolec,
+body[data-theme="Augusztus 20."] .felsolec,
+body[data-theme="Október 23."] .felsolec {
+  color: #477050;
+}
+
+body[data-theme="Húsvét (következő)"],
+body[data-theme="Húsvét"] {
+  background-color: #d8f3dc;
+}
+
+body[data-theme="Húsvét (következő)"] section,
+body[data-theme="Húsvét (következő)"] .datumvalaszto,
+body[data-theme="Húsvét (következő)"] .unnep,
+body[data-theme="Húsvét"] section,
+body[data-theme="Húsvét"] .datumvalaszto,
+body[data-theme="Húsvét"] .unnep {
+  background-color: #b8c0ff;
+}
+
+body[data-theme="Húsvét (következő)"] h1,
+body[data-theme="Húsvét (következő)"] .idozito,
+body[data-theme="Húsvét (következő)"] .unnep a,
+body[data-theme="Húsvét"] h1,
+body[data-theme="Húsvét"] .idozito,
+body[data-theme="Húsvét"] .unnep a {
+  color: #ff70a6;
+}
+
+body[data-theme="Húsvét (következő)"] h2,
+body[data-theme="Húsvét (következő)"] h3,
+body[data-theme="Húsvét (következő)"] .h1_2,
+body[data-theme="Húsvét"] h2,
+body[data-theme="Húsvét"] h3,
+body[data-theme="Húsvét"] .h1_2 {
+  color: #4a4e69;
+}
+
+body[data-theme="Húsvét (következő)"] p,
+body[data-theme="Húsvét (következő)"] .felsolec,
+body[data-theme="Húsvét"] p,
+body[data-theme="Húsvét"] .felsolec {
+  color: #2b2d42;
+}
+
+body[data-theme="Húsvét (következő)"] input,
+body[data-theme="Húsvét"] input {
+  background-color: #ffd6ff;
+  color: #2b2d42;
+  border-color: #ff70a6;
+}
+
+body[data-theme="Mindenszentek"] {
+  background-color: #0f1115;
+}
+
+body[data-theme="Mindenszentek"]::before {
+  opacity: 1;
+  background-image: radial-gradient(circle at 50% 20%, #1e2530 0%, #0f1115 80%);
+}
+
+body[data-theme="Mindenszentek"] section,
+body[data-theme="Mindenszentek"] .datumvalaszto,
+body[data-theme="Mindenszentek"] .unnep {
+  background-color: #22262e;
+  box-shadow:
+    0 8px 16px rgba(0, 0, 0, 0.7),
+    0 0 15px rgba(212, 163, 89, 0.15);
+  border: 1px solid #343a46;
+}
+
+body[data-theme="Mindenszentek"] .unnep:hover {
+  background-color: #2d333e;
+}
+
+body[data-theme="Mindenszentek"] h1,
+body[data-theme="Mindenszentek"] .idozito,
+body[data-theme="Mindenszentek"] .unnep a {
+  color: #ffb703;
+}
+
+body[data-theme="Mindenszentek"] .unnep a:hover {
+  color: #ffd166;
+}
+
+body[data-theme="Mindenszentek"] h2,
+body[data-theme="Mindenszentek"] h3,
+body[data-theme="Mindenszentek"] .h1_2 {
+  color: #e0e6ed;
+}
+
+body[data-theme="Mindenszentek"] p,
+body[data-theme="Mindenszentek"] .felsolec {
+  color: #8d99ae;
+}
+
+body[data-theme="Mindenszentek"] input {
+  background-color: #181b20;
+  color: #e0e6ed;
+  border-color: #4a5568;
+}
+
+body[data-theme="Szökőnap"] {
+  background-color: #a2d2ff;
+}
+
+body[data-theme="Szökőnap"]::before {
+  opacity: 1;
+  background-image: radial-gradient(circle at 50% 30%, #bde0fe 0%, #a2d2ff 80%);
+}
+
+body[data-theme="Szökőnap"] section,
+body[data-theme="Szökőnap"] .datumvalaszto,
+body[data-theme="Szökőnap"] .unnep {
+  background-color: #2b4c7e;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  border: 1px solid #4a7bb0;
+}
+
+body[data-theme="Szökőnap"] .unnep:hover {
+  background-color: #385d99;
+}
+
+body[data-theme="Szökőnap"] h1,
+body[data-theme="Szökőnap"] .idozito,
+body[data-theme="Szökőnap"] .unnep a {
+  color: #ffea00;
+}
+
+body[data-theme="Szökőnap"] .unnep a:hover {
+  color: #ffff80;
+}
+
+body[data-theme="Szökőnap"] h2,
+body[data-theme="Szökőnap"] h3,
+body[data-theme="Szökőnap"] .h1_2 {
+  color: #ffd600;
+}
+
+body[data-theme="Szökőnap"] p,
+body[data-theme="Szökőnap"] .felsolec {
+  color: #e0f2fe;
+}
+
+body[data-theme="Szökőnap"] input {
+  background-color: #1e3a60;
+  color: #ffea00;
+  border-color: #ffea00;
+}
